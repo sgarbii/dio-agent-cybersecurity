@@ -10,3 +10,10 @@ Thumbs.db
 # Logs e temporários
 *.log
 .tmp/
+
+# Python
+__pycache__/
+*.pyc
+
+# Arquivos de prévia gerados localmente
+Claude outputs/
